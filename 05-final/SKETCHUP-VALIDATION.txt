@@ -1,0 +1,23 @@
+Lan A concept model — v2 light — AUTOMATIC VALIDATION
+Generated inside SketchUp by build_lanA_site_v2_light.rb
+SUMMARY: 19/19 checks PASSED
+----------------------------------------------------------------
+[PASS] bridge width               measured=7.00 expected=7.00 m
+[PASS] bridge span                measured=20.00 expected=20.00 m
+[PASS] bridge approach            measured=10.00 expected=10.00 m
+[PASS] parking depth              measured=33.99 expected=34.00 m
+[PASS] tag: Existing Context      present
+[PASS] tag: Proposed Roads        present
+[PASS] tag: Proposed Parking      present
+[PASS] tag: Pedestrian Areas      present
+[PASS] tag: Landscape             present
+[PASS] tag: Trees                 present
+[PASS] tag: Site Furniture        present
+[PASS] tag: Water                 present
+[PASS] tag: Approximate Elements  present
+[PASS] scene: 1 - Overview (P     present
+[PASS] scene: 2 - From main r     present
+[PASS] scene: 3 - Toward wate     present
+[PASS] scene: 4 - Along bridg     present
+[PASS] units = meters             LengthUnit=4 (4=m)
+[PASS] geolocation present        lat=12.60225, lon=102.105694

@@ -1,0 +1,25 @@
+# --- SketchUp autosave / backup / recovery (NOT the real .skp deliverables) ---
+*.skb
+AutoSave_*.skp
+*.skp.tmp
+*~sketchup*
+# SketchUp lock files
+*.skp.lock
+.~lock.*
+
+# --- Temporary files ---
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# --- OS caches ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# NOTE: intentionally NOT ignored — source PDF, Ruby generators, the FAILED_
+# preservation copy, native .skp deliverables, validation report, screenshots,
+# project reports, and CHECKPOINT.md are all committed.
