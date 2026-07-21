@@ -1,0 +1,2 @@
+filename,type,station_or_code,bearing,lat,lon,datetime,device,method,confidence,notes
+LANA_P2_PHOTO_ST09_240_YYYYMMDD_001.jpg,PHOTO,ST09,240,12.602179,102.106585,,,"laser/tape/estimate",high,"HERO - bridge mid-span looking back at plaza"
